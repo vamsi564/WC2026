@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">16518cb12f6e7210c49b613bcfa4e3da</canvas>
+        <component display_value="Single score">d24d53f60350de7a652caf3188a46ed2</component>
+        <component_props>{"showFilterIcon":true,"dateFormat":"default","showMaximumRange":false,"scoreType":null,"showFirstGroupAggregate":false,"showForecast":false,"showZero":true,"filterPerMetric":[],"sortBy":"value","dataSources":[{"sourceType":"table","allowRealTime":true,"label":"Finance Case Management","id":"tablex_snc_finance_de_0_case_mgmt1768904002232","tableOrViewName":"x_snc_finance_de_0_case_mgmt","dataCategories":["trend","group","simple"],"isDatabaseView":false,"filterQuery":"active=true^priority=1"}],"chartInteractionActionGoToURLInput":"https://demoalectriallwfzu127289.service-now.com/now/finance-dept-case-management/list/params/list-id/978084712f2e7210c49b613bcfa4e367/tiny-id/AwjNYXkROn73aAQcOhzEq3wEJ6IOZg8C","period":"M","showChange":false,"configVersion":"23.0.0-ci-SNAPSHOT","showSubAggregate":false,"showSecondGroupAggregate":false,"showMetricLabel":false,"headingPosition":"top","showHeaderSeparator":false,"showSparkline":false,"showTarget":false,"metrics":[{"numberFormat":{"customFormat":false},"id":"tablex_snc_finance_de_0_case_mgmt17689040022321768904002240","aggregateFunction":"COUNT","dataSource":"tablex_snc_finance_de_0_case_mgmt1768904002232","axisId":"primary"}],"showChangeFrom":false,"headerTitle":"Critical Tasks","applyDateRange":false,"chartInteractionEnabled":true,"sortByOrder":"desc","componentId":"3eiarjsv","showThreshold":false,"allowChangeDateRange":false,"showScoreDate":false,"noDebounce":"","hideMatrixAggregate":false,"trendBy":null,"numberOfPeriods":3,"groupBy":null,"contextMenuActions":[],"showTrend":false,"enableRealTimeUpdate":true,"showScoreUpdateTime":true,"showForecastRange":false,"showAbsolutePeriod":false,"scoreSize":"md","followFilters":true,"useRelativeScoreTime":false,"showTotalAggregate":false,"showChangePercentage":false,"chartInteractionAction":"goToUrl","showHeader":true,"bareBorder":false,"showDateRangeByDefault":false,"showConfidenceBand":false,"showComment":false,"wrapTitle":false,"showBorder":true,"colorConfig":{"type":"default"},"filterConfigurations":[],"showGapPercentage":false,"showDataPassthrough":false,"sparklineStyle":"area","newReporting":false,"enableDrilldown":true}</component_props>
+        <h>9</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+        <sys_created_on>2026-01-20 10:13:23</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9a51ccb12f6e7210c49b613bcfa4e317</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Finance Dept Case Management" source="x_snc_finance_de_0">714327ad2fea3210c49b613bcfa4e3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Finance Dept Case Management">714327ad2fea3210c49b613bcfa4e3c0</sys_scope>
+        <sys_update_name>par_dashboard_widget_9a51ccb12f6e7210c49b613bcfa4e317</sys_update_name>
+        <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+        <sys_updated_on>2026-01-22 19:07:42</sys_updated_on>
+        <visualization/>
+        <w>16</w>
+        <widget_props/>
+        <x>32</x>
+        <y>3</y>
+    </par_dashboard_widget>
+</record_update>

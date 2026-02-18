@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent/>
+        <macroponent_config>{
+    "table": "x_snc_finance_de_0_case_mgmt",
+    "sysId": "720fb7252fea7210c49b613bcfa4e3b6",
+    "query": null,
+    "extraParams": null,
+    "views": null,
+    "selectedTab": null
+}</macroponent_config>
+        <screen display_value="Record Default">71800071152e72109d789979b05a7ca5</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+        <sys_created_on>2026-01-21 06:21:41</sys_created_on>
+        <sys_id>d2e55cc62f26ba10c49b613bcfa4e3b3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Finance Dept Case Management" source="x_snc_finance_de_0">714327ad2fea3210c49b613bcfa4e3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Finance Dept Case Management">714327ad2fea3210c49b613bcfa4e3c0</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_d2e55cc62f26ba10c49b613bcfa4e3b3</sys_update_name>
+        <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+        <sys_updated_on>2026-01-21 06:21:41</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

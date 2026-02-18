@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m">
+    <ais_search_profile_ais_search_source_m2m action="INSERT_OR_UPDATE">
+        <exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results>
+        <exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results>
+        <exclude_in_regular_search>false</exclude_in_regular_search>
+        <profile display_value="finance-dept-case-management Search Profile">f58000715d2e7210f1ff514c89b5cdc9</profile>
+        <search_source display_value="Finance Case Management">c151c8b12f6e7210c49b613bcfa4e316</search_source>
+        <sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name>
+        <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+        <sys_created_on>2026-01-20 10:13:18</sys_created_on>
+        <sys_id>8951c8b12f6e7210c49b613bcfa4e31c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>finance-dept-case-management Search Profile.Finance Case Management</sys_name>
+        <sys_package display_value="Finance Dept Case Management" source="x_snc_finance_de_0">714327ad2fea3210c49b613bcfa4e3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Finance Dept Case Management">714327ad2fea3210c49b613bcfa4e3c0</sys_scope>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_8951c8b12f6e7210c49b613bcfa4e31c</sys_update_name>
+        <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+        <sys_updated_on>2026-01-20 10:13:18</sys_updated_on>
+    </ais_search_profile_ais_search_source_m2m>
+</record_update>

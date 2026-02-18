@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_form_action">
+    <sys_ux_form_action action="INSERT_OR_UPDATE">
+        <action_type>ui_action</action_type>
+        <active>true</active>
+        <declarative_action/>
+        <description/>
+        <name>ReOpen</name>
+        <specificity>20</specificity>
+        <sys_class_name>sys_ux_form_action</sys_class_name>
+        <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+        <sys_created_on>2026-01-21 06:30:53</sys_created_on>
+        <sys_id>0d08d08a2f66ba10c49b613bcfa4e37b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ReOpen</sys_name>
+        <sys_package display_value="Finance Dept Case Management" source="x_snc_finance_de_0">714327ad2fea3210c49b613bcfa4e3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Finance Dept Case Management">714327ad2fea3210c49b613bcfa4e3c0</sys_scope>
+        <sys_update_name>sys_ux_form_action_0d08d08a2f66ba10c49b613bcfa4e37b</sys_update_name>
+        <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+        <sys_updated_on>2026-01-21 06:30:53</sys_updated_on>
+        <table>x_snc_finance_de_0_case_mgmt</table>
+        <ui_action display_value="ReOpen">6e3c74312faaf210c49b613bcfa4e39d</ui_action>
+    </sys_ux_form_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=0d08d08a2f66ba10c49b613bcfa4e37b"/>
+</record_update>

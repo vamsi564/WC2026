@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_screen_type">
+    <sys_ux_screen_type action="INSERT_OR_UPDATE">
+        <description/>
+        <name>Dashboard Library</name>
+        <sys_class_name>sys_ux_screen_type</sys_class_name>
+        <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+        <sys_created_on>2026-01-20 10:09:50</sys_created_on>
+        <sys_id>7d800071f32e72108f5dbcfa526e3ea3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Dashboard Library</sys_name>
+        <sys_package display_value="Finance Dept Case Management" source="x_snc_finance_de_0">714327ad2fea3210c49b613bcfa4e3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Finance Dept Case Management">714327ad2fea3210c49b613bcfa4e3c0</sys_scope>
+        <sys_update_name>sys_ux_screen_type_7d800071f32e72108f5dbcfa526e3ea3</sys_update_name>
+        <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+        <sys_updated_on>2026-01-20 10:09:50</sys_updated_on>
+    </sys_ux_screen_type>
+    <sys_translated_text action="delete_multiple" query="documentkey=7d800071f32e72108f5dbcfa526e3ea3"/>
+</record_update>

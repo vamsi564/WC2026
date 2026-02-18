@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="09a6a7252fae3210c49b613bcfa4e313" sys_domain="global" table="x_snc_finance_de_0_case_mgmt" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 14:27:25</sys_created_on>
+            <sys_id>b77bb4792f6af210c49b613bcfa4e36b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_finance_de_0_case_mgmt" sys_domain="global" view="Default view">09a6a7252fae3210c49b613bcfa4e313</sys_ui_section>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 14:27:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>from</element>
+            <position>1</position>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 14:27:25</sys_created_on>
+            <sys_id>377bb4792f6af210c49b613bcfa4e379</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_finance_de_0_case_mgmt" sys_domain="global" view="Default view">09a6a7252fae3210c49b613bcfa4e313</sys_ui_section>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 14:27:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>active</element>
+            <position>2</position>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 14:27:25</sys_created_on>
+            <sys_id>b37bb4792f6af210c49b613bcfa4e37a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_finance_de_0_case_mgmt" sys_domain="global" view="Default view">09a6a7252fae3210c49b613bcfa4e313</sys_ui_section>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 14:27:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>parent_record</element>
+            <position>3</position>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 14:27:25</sys_created_on>
+            <sys_id>337bb4792f6af210c49b613bcfa4e37b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_finance_de_0_case_mgmt" sys_domain="global" view="Default view">09a6a7252fae3210c49b613bcfa4e313</sys_ui_section>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 14:27:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>4</position>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 14:27:25</sys_created_on>
+            <sys_id>bf7bb4792f6af210c49b613bcfa4e37b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_finance_de_0_case_mgmt" sys_domain="global" view="Default view">09a6a7252fae3210c49b613bcfa4e313</sys_ui_section>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 14:27:25</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>state</element>
+            <position>5</position>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 14:27:25</sys_created_on>
+            <sys_id>3f7bb4792f6af210c49b613bcfa4e37c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_finance_de_0_case_mgmt" sys_domain="global" view="Default view">09a6a7252fae3210c49b613bcfa4e313</sys_ui_section>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 14:27:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>priority</element>
+            <position>6</position>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 14:27:25</sys_created_on>
+            <sys_id>bb7bb4792f6af210c49b613bcfa4e37d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_finance_de_0_case_mgmt" sys_domain="global" view="Default view">09a6a7252fae3210c49b613bcfa4e313</sys_ui_section>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 14:27:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assignment_group</element>
+            <position>7</position>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 14:27:25</sys_created_on>
+            <sys_id>3b7bb4792f6af210c49b613bcfa4e37e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_finance_de_0_case_mgmt" sys_domain="global" view="Default view">09a6a7252fae3210c49b613bcfa4e313</sys_ui_section>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 14:27:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_to</element>
+            <position>8</position>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 14:27:25</sys_created_on>
+            <sys_id>b77bb4792f6af210c49b613bcfa4e37f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_finance_de_0_case_mgmt" sys_domain="global" view="Default view">09a6a7252fae3210c49b613bcfa4e313</sys_ui_section>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 14:27:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>folder</element>
+            <position>9</position>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 14:27:25</sys_created_on>
+            <sys_id>377bb4792f6af210c49b613bcfa4e380</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_finance_de_0_case_mgmt" sys_domain="global" view="Default view">09a6a7252fae3210c49b613bcfa4e313</sys_ui_section>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 14:27:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>10</position>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 14:27:25</sys_created_on>
+            <sys_id>b37bb4792f6af210c49b613bcfa4e381</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_finance_de_0_case_mgmt" sys_domain="global" view="Default view">09a6a7252fae3210c49b613bcfa4e313</sys_ui_section>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 14:27:25</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>short_description</element>
+            <position>11</position>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 14:27:25</sys_created_on>
+            <sys_id>337bb4792f6af210c49b613bcfa4e382</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_finance_de_0_case_mgmt" sys_domain="global" view="Default view">09a6a7252fae3210c49b613bcfa4e313</sys_ui_section>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 14:27:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>12</position>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 14:27:25</sys_created_on>
+            <sys_id>bf7bb4792f6af210c49b613bcfa4e382</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_finance_de_0_case_mgmt" sys_domain="global" view="Default view">09a6a7252fae3210c49b613bcfa4e313</sys_ui_section>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 14:27:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>work_notes</element>
+            <position>13</position>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 14:27:25</sys_created_on>
+            <sys_id>3f7bb4792f6af210c49b613bcfa4e383</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_finance_de_0_case_mgmt" sys_domain="global" view="Default view">09a6a7252fae3210c49b613bcfa4e313</sys_ui_section>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 14:27:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_snc_finance_de_0_case_mgmt</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 08:16:42</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>09a6a7252fae3210c49b613bcfa4e313</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_finance_de_0_case_mgmt</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Finance Dept Case Management" source="x_snc_finance_de_0">714327ad2fea3210c49b613bcfa4e3c0</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Finance Dept Case Management">714327ad2fea3210c49b613bcfa4e3c0</sys_scope>
+            <sys_update_name>sys_ui_section_09a6a7252fae3210c49b613bcfa4e313</sys_update_name>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 08:16:42</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

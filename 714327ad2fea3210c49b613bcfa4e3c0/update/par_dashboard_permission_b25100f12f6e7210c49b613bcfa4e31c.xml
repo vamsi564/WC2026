@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="INSERT_OR_UPDATE">
+        <can_read>true</can_read>
+        <can_share>false</can_share>
+        <can_write>false</can_write>
+        <dashboard display_value="Finance Dept Case Management">42518cb12f6e7210c49b613bcfa4e35d</dashboard>
+        <group/>
+        <owner>false</owner>
+        <role display_value="x_snc_finance_de_0.admin" name="x_snc_finance_de_0.admin">464367ad2fea3210c49b613bcfa4e3e6</role>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+        <sys_created_on>2026-01-20 10:13:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b25100f12f6e7210c49b613bcfa4e31c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>42518cb12f6e7210c49b613bcfa4e35d</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Finance Dept Case Management" source="x_snc_finance_de_0">714327ad2fea3210c49b613bcfa4e3c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Finance Dept Case Management">714327ad2fea3210c49b613bcfa4e3c0</sys_scope>
+        <sys_update_name>par_dashboard_permission_b25100f12f6e7210c49b613bcfa4e31c</sys_update_name>
+        <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+        <sys_updated_on>2026-01-20 10:13:25</sys_updated_on>
+        <user/>
+    </par_dashboard_permission>
+</record_update>

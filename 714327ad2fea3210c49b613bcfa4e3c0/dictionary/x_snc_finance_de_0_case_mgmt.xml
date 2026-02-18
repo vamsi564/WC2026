@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="7f96e3252fae3210c49b613bcfa4e37f" extends="task" label="Finance Case Management" max_length="40" name="x_snc_finance_de_0_case_mgmt" text_index="true" type="collection">
+        <element label="Folder" max_length="40" name="folder" type="string"/>
+        <element label="From" max_length="32" name="from" reference="sys_user" type="reference"/>
+        <element label="Parent Record" max_length="32" name="parent_record" reference="x_snc_finance_de_0_case_mgmt" type="reference"/>
+    </element>
+</database>

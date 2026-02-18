@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_related sys_domain="global" table="x_snc_finance_de_0_case_mgmt" version="2" view="workspace-finance-dept-case-management-0">
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Finance Case Management - Workspace Finance Dept Case Management 0" name="x_snc_finance_de_0_case_mgmt" related_list="NULL" sys_domain="global" view="39800071002e72105302cfa6532fa4be">71514cb12f6e7210c49b613bcfa4e337</list_id>
+            <order_by/>
+            <position>0</position>
+            <related_list>x_snc_finance_de_0_case_mgmt.parent_record</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 10:13:21</sys_created_on>
+            <sys_id>71514cb12f6e7210c49b613bcfa4e339</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 10:13:21</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list action="INSERT_OR_UPDATE">
+            <calculated_name>Finance Case Management - Workspace Finance Dept Case Management 0</calculated_name>
+            <filter/>
+            <name>x_snc_finance_de_0_case_mgmt</name>
+            <order_by/>
+            <position/>
+            <related_list/>
+            <sys_class_name>sys_ui_related_list</sys_class_name>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 10:13:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>71514cb12f6e7210c49b613bcfa4e337</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Finance Case Management - Workspace Finance Dept Case Management 0</sys_name>
+            <sys_package display_value="Finance Dept Case Management" source="x_snc_finance_de_0">714327ad2fea3210c49b613bcfa4e3c0</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Finance Dept Case Management">714327ad2fea3210c49b613bcfa4e3c0</sys_scope>
+            <sys_update_name>sys_ui_related_x_snc_finance_de_0_case_mgmt_workspace-finance-dept-case-management-0</sys_update_name>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 10:13:21</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace Finance Dept Case Management 0" name="workspace-finance-dept-case-management-0">39800071002e72105302cfa6532fa4be</view>
+            <view_name/>
+        </sys_ui_related_list>
+    </sys_ui_related>
+</record_update>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_related sys_domain="global" table="x_snc_finance_de_0_case_mgmt" version="2" view="">
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Finance Case Management - Default view" name="x_snc_finance_de_0_case_mgmt" related_list="NULL" sys_domain="global" view="Default view">561c2be12f627210c49b613bcfa4e36f</list_id>
+            <order_by/>
+            <position>0</position>
+            <related_list>x_snc_finance_de_0_case_mgmt.parent_record</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 08:40:32</sys_created_on>
+            <sys_id>921c2be12f627210c49b613bcfa4e372</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 08:40:32</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list action="INSERT_OR_UPDATE">
+            <calculated_name>Finance Case Management - Default view</calculated_name>
+            <filter/>
+            <name>x_snc_finance_de_0_case_mgmt</name>
+            <order_by/>
+            <position/>
+            <related_list/>
+            <sys_class_name>sys_ui_related_list</sys_class_name>
+            <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+            <sys_created_on>2026-01-20 08:40:32</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>561c2be12f627210c49b613bcfa4e36f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Case Mgmt - Default view</sys_name>
+            <sys_package display_value="Finance Dept Case Management" source="x_snc_finance_de_0">714327ad2fea3210c49b613bcfa4e3c0</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Finance Dept Case Management">714327ad2fea3210c49b613bcfa4e3c0</sys_scope>
+            <sys_update_name>sys_ui_related_x_snc_finance_de_0_case_mgmt_null</sys_update_name>
+            <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+            <sys_updated_on>2026-01-20 08:40:32</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_related_list>
+    </sys_ui_related>
+</record_update>
